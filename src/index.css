@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    color: #333333;
+
+    background-color: #FDFBF7;
+}
+#root {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+p {
+    line-height: 1.6;
+}
